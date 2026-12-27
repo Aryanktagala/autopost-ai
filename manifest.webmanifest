@@ -1,0 +1,10 @@
+{
+  "name": "AutoPost AI",
+  "short_name": "AutoPost",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f6fa",
+  "theme_color": "#111827",
+  "description": "Social content planning workspace",
+  "icons": []
+}
